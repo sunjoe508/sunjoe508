@@ -22,19 +22,42 @@
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="220" title="Working on Laptop"/>
-</p>
+## ⚡ Beyond the Code
 
-🚀 Front-End & Full-Stack Developer — ALX Africa Software Engineering (Front-End Specialization)
-🎓 Diploma in Information Technology (Credit) — KCA University
-🛠️ ICT & Systems Support — Ministry of East African Community / ASALs and Regional Development, and Ministry of Education
-⚙️ Backend logic • APIs • Automation
-🏛️ Former Secretary General, Independent Electoral Commission, KCA University
-📸 Also into photography, videography & creative media
-🌍 Based in Nairobi, Kenya
+```yaml
+name: Joseph Mungai
+alias: Engineer Joe
+location: Nairobi, Kenya 🇰🇪
+role: Software Developer & ICT Professional
+mindset: Learn. Build. Innovate. Repeat.
+```
 
-> Code is structure. Discipline builds reliability. Impact is the mission.
+🚀 **BUILDING:** Front-End experiences, Full-Stack applications & digital solutions.
+
+🧠 **EXPLORING:** Backend Engineering • APIs • Automation • Cybersecurity • AI.
+
+🎓 **FOUNDATION:** Diploma in IT (KCA University) | Software Engineering (ALX Africa).
+
+🛠️ **EXPERIENCE:** ICT & Systems Support — Ministry of Education, Kenya (Former).
+
+🏛️ **LEADERSHIP:** Former Secretary General — Independent Electoral Commission, KCA University.
+
+🎬 **CREATIVE SIDE:** Photography • Videography • Visual Storytelling.
+
+🌍 **MISSION:** Turning ideas into technology that solves real-world problems.
 
 ---
+
+**`< BUILD. BREAK. LEARN. REBUILD. />`**
+
+> "I don't just write code. I build solutions, challenge possibilities and create impact."
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILDING-Digital%20Solutions-00F7FF?style=for-the-badge&logo=github&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BASED%20IN-Kenya-00C853?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -49,19 +72,20 @@
 
 ---
 
-## 🎯 Currently
+## 🎯 `CURRENTLY.IN()`
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif" width="220" title="Designer vs Developer"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif" width="230" alt="Developer coding"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Programming animation"/>
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="230" alt="Learning technology"/>
 </p>
 
-🔭 Building and polishing personal web projects
-🌱 Deepening my full-stack and AI toolkit skills
-🤝 Open to internship/entry-level front-end & ICT opportunities
-💬 Ask me about front-end dev, ICT support, or KCA University elections!
+<p align="center">
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="230" alt="Creative technology"/>
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="230" alt="Technology and innovation"/>
+</p>
 
 ---
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -81,54 +105,55 @@
 
 ---
 
-## 🏆 GitHub Profile Trophy
+
+## 🏆 GitHub Activity & Analytics
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sunjoe508&theme=onedark&no-frame=false&no-bg=true&margin-w=4&row=2&column=4&border=00F7FF" width="80%"/>
+  <img src="https://github-readme-streak-stats.demolab.com/?user=sunjoe508&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF"
+       width="80%" alt="GitHub contribution streak"/>
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="220" title="Pro Coder"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=sunjoe508&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF"
+       width="48%" alt="GitHub statistics"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sunjoe508&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF"
+       width="48%" alt="Most used programming languages"/>
 </p>
 
----
+
 
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunjoe508&theme=react-dark&bg_color=0d1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=false&border_color=00F7FF" width="95%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sunjoe508&theme=react-dark&bg_color=0d1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=false&border_color=00F7FF"
+    width="95%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sunjoe508/sunjoe508/output/github-contribution-grid-snake.svg" alt="Contribution Snake animation" width="100%" />
-</p>
-
-
-## 🌐 Connect With Me
+## 🌐 CONNECT WITH ME
 
 <p align="center">
   <a href="https://twitter.com/MungaSun25382">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/joseph-mungai-379193202/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/joe_p.o.e.t/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:joemunga329@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213760705-0d5bf320-4f43-4352-b74b-0889ae726bf7.gif" width="150" title="Hi There"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif" width="280" alt="Developer coding animation"/>
 </p>
-
 ---
 
 <p align="center">
