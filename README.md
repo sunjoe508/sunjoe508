@@ -16,7 +16,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/216656977-1c9d8a85-62b4-4e43-87dc-8c7e3d3f5a61.gif" width="100%"/>
 </p>
 
----
+
 
 ## 👨🏾‍💻 About Me
 
@@ -46,7 +46,7 @@ mindset: Learn. Build. Innovate. Repeat.
 
 🌍 **MISSION:** Turning ideas into technology that solves real-world problems.
 
----
+
 
 **`< BUILD. BREAK. LEARN. REBUILD. />`**
 
@@ -70,7 +70,7 @@ mindset: Learn. Build. Innovate. Repeat.
   <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="180" title="Code the cool stuff"/>
 </p>
 
----
+
 
 ## 🎯 `CURRENTLY.IN()`
 
@@ -85,7 +85,6 @@ mindset: Learn. Build. Innovate. Repeat.
   <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="230" alt="Technology and innovation"/>
 </p>
 
----
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -103,7 +102,7 @@ mindset: Learn. Build. Innovate. Repeat.
   <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="150" title="Coding in Peace"/>
 </p>
 
----
+
 
 
 ## 🏆 GitHub Activity & Analytics
@@ -132,7 +131,7 @@ mindset: Learn. Build. Innovate. Repeat.
   />
 </p>
 
----
+
 
 ## 🌐 CONNECT WITH ME
 
@@ -154,7 +153,7 @@ mindset: Learn. Build. Innovate. Repeat.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif" width="280" alt="Developer coding animation"/>
 </p>
----
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sunjoe508&label=Profile+Views&color=00F7FF&style=for-the-badge"/>
